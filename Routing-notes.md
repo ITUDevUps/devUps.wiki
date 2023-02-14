@@ -1,4 +1,3 @@
-# Routing Notes
 
 '/' 			= renders a user timeline
 
